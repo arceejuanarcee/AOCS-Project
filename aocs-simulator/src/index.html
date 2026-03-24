@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>AOCS Simulator</title>
+
+    <script src="https://unpkg.com/cesium@1.113/Build/Cesium/Cesium.js"></script>
+    <link href="https://unpkg.com/cesium@1.113/Build/Cesium/Widgets/widgets.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="./styles/main.css">
+</head>
+
+<body>
+
+<div id="sidebar">
+    <h2>AOCS Simulator</h2>
+
+    <label>Mode</label>
+    <select id="mode">
+        <option value="nadir">Nadir</option>
+        <option value="inertial">Inertial</option>
+        <option value="detumble">Detumble</option>
+    </select>
+
+    <button onclick="runSimulation()">Run</button><br><br>
+
+    <label>
+        <input type="checkbox" id="followToggle" checked>
+        Follow Satellite
+    </label>
+</div>
+
+<div id="cesiumContainer"></div>
+
+<script src="./scripts/renderer.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,17 @@
+body {
+    margin: 0;
+    display: flex;
+    font-family: Arial, sans-serif;
+}
+
+#sidebar {
+    width: 250px;
+    background: #1e1e1e;
+    color: white;
+    padding: 10px;
+}
+
+#cesiumContainer {
+    width: calc(100% - 250px);
+    height: 100vh;
+}
