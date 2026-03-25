@@ -3,36 +3,43 @@
 <head>
     <meta charset="utf-8">
     <title>AOCS Simulator</title>
-
     <script src="https://unpkg.com/cesium@1.113/Build/Cesium/Cesium.js"></script>
     <link href="https://unpkg.com/cesium@1.113/Build/Cesium/Widgets/widgets.css" rel="stylesheet">
-
     <link rel="stylesheet" href="./styles/main.css">
 </head>
-
 <body>
+    <div id="sidebar">
+        <h2>AOCS Simulator</h2>
 
-<div id="sidebar">
-    <h2>AOCS Simulator</h2>
+        <button id="addDemoBtn">Add Demo Satellite</button>
+        <button id="clearBtn">Clear All</button>
 
-    <label>Mode</label>
-    <select id="mode">
-        <option value="nadir">Nadir</option>
-        <option value="inertial">Inertial</option>
-        <option value="detumble">Detumble</option>
-    </select>
+        <hr>
 
-    <button onclick="runSimulation()">Run</button><br><br>
+        <label for="satelliteSelect">Selected Satellite</label>
+        <select id="satelliteSelect"></select>
 
-    <label>
-        <input type="checkbox" id="followToggle" checked>
-        Follow Satellite
-    </label>
-</div>
+        <label><input type="checkbox" id="followToggle" checked> Follow Selected</label>
+        <label><input type="checkbox" id="axesToggle"> Show Axes</label>
+        <label><input type="checkbox" id="inertialToggle"> Inertial View</label>
 
-<div id="cesiumContainer"></div>
+        <hr>
 
-<script src="./scripts/renderer.js"></script>
+        <label for="noradInput">NORAD ID</label>
+        <input id="noradInput" type="text" placeholder="e.g. 25544">
 
+        <label for="epochInput">Historical Epoch (optional)</label>
+        <input id="epochInput" type="text" placeholder="YYYY-MM-DD or 2024-03-24T12:30:00Z">
+
+        <button id="fetchBtn">Fetch & Add Satellite</button>
+
+        <hr>
+
+        <div id="statusBox">Ready.</div>
+    </div>
+
+    <div id="cesiumContainer"></div>
+
+    <script src="./scripts/renderer.js"></script>
 </body>
 </html>

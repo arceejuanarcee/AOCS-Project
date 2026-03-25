@@ -1,19 +1,15 @@
 {
   "name": "aocs-simulator",
   "version": "1.0.0",
-  "description": "",
   "main": "src/main.js",
   "scripts": {
-    "start": "live-server src"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "devDependencies": {
-    "electron": "^41.0.3",
-    "live-server": "^1.2.2"
+    "start": "electron ."
   },
   "dependencies": {
-    "cesium": "^1.139.1"
+    "axios": "^1.7.9",
+    "satellite.js": "^6.0.1"
+  },
+  "devDependencies": {
+    "electron": "^33.2.1"
   }
 }
